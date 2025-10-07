@@ -1,4 +1,11 @@
-import Image from "next/image";
+export default function Home() {
+  return (
+    <main className="flex flex-col items-center justify-center min-h-screen gap-6">
+      <h1 className="text-3xl font-bold text-[color:var(--mesh-text)]">WC&nbsp;Mesh Frontend</h1>
+      <p className="text-[color:var(--mesh-text-2)]">Landing page coming soon.</p>
+    </main>
+  );
+}
 
 export default function Home() {
   return (
